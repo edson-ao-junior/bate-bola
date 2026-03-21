@@ -296,7 +296,7 @@ class BateBolaManager:
                     observacoes.append("Primeiro racha: jogo até 20 pontos.")
                 elif total_ativos > 10:
                     observacoes.append("Primeiro racha: 15 minutos; empate decide na primeira cesta.")
-                observacoes.append("Horário oficial de início: 09:00.")
+                #observacoes.append("Horário oficial de início: 09:00.")
                 observacoes.append("Sem lances livres.")
 
             jogadores_em_quadra = set(equipe_a.jogadores + equipe_b.jogadores)
